@@ -1,0 +1,348 @@
+{
+  "diseases": [
+    {
+      "plant": "Apple",
+      "disease": "Apple scab",
+      "scientific_name": "Venturia inaequalis",
+      "disease_information": "A fungal disease that causes dark, olive-green to black lesions on leaves and fruit. It is especially damaging during wet, cool conditions.",
+      "disease_prevalence": "Common in temperate regions with high humidity during spring.",
+      "symptoms": "Dark lesions on leaves and fruit, premature defoliation.",
+      "treatments": "Application of fungicides, removal of infected material, and use of resistant cultivars.",
+      "preventions": "Regular fungicide spraying, proper pruning, and sanitation practices."
+    },
+    {
+      "plant": "Apple",
+      "disease": "Black rot",
+      "scientific_name": "Uncertain – presumed fungal origin",
+      "disease_information": "A disease characterized by dark rot on fruits and lesions on leaves. Exact causal agents may vary.",
+      "disease_prevalence": "Occurs in environments with prolonged moisture and high humidity.",
+      "symptoms": "Dark, rotting spots on fruits and leaves; premature fruit drop.",
+      "treatments": "Removal of infected fruits, fungicide treatments, and proper canopy management.",
+      "preventions": "Ensure good air circulation, regular sanitation, and careful monitoring during wet periods."
+    },
+    {
+      "plant": "Apple",
+      "disease": "Cedar apple rust",
+      "scientific_name": "Gymnosporangium juniperi-virginianae",
+      "disease_information": "A fungal disease requiring two hosts (apple and juniper) that results in orange to rust-colored spots on apple leaves and fruit.",
+      "disease_prevalence": "Common in areas where both host species co-exist.",
+      "symptoms": "Orange spots on leaves and fruit; yellowing and premature leaf drop.",
+      "treatments": "Fungicide sprays and removal of galls from juniper trees to interrupt the life cycle.",
+      "preventions": "Plant resistant varieties, remove nearby alternate hosts, and apply protective sprays during high-risk periods."
+    },
+    {
+      "plant_scientific_name": "Apple",
+      "disease_prevention_advice": "Maintain a healthy tree through balanced nutrition and proper pruning.",
+      "sanitation_measures": "Remove fallen leaves and fruit; clean tools regularly to prevent pathogen spread.",
+      "crop_rotation_and_diversity": "Not applicable for perennial trees; focus on cultivar diversity and resistant varieties.",
+      "water_management_tips": "Ensure proper irrigation without waterlogging to reduce fungal conditions."
+    },
+    {
+      "plant_scientific_name": "Blueberry",
+      "disease_prevention_advice": "Enhance plant vigor through appropriate fertilization and soil management.",
+      "sanitation_measures": "Remove and destroy any plant debris that may harbor pathogens.",
+      "crop_rotation_and_diversity": "Rotate with non-host crops when possible to reduce pathogen load.",
+      "water_management_tips": "Avoid overwatering and use drip irrigation to maintain optimal moisture."
+    },
+    {
+      "plant": "Cherry (including sour)",
+      "disease": "Powdery mildew",
+      "scientific_name": "Podosphaera clandestina",
+      "disease_information": "A fungal disease causing a white, powdery coating on leaves and fruit, affecting photosynthesis and fruit quality.",
+      "disease_prevalence": "Common in warm, dry climates with sudden humidity spikes.",
+      "symptoms": "White powdery growth on leaves and fruits; potential leaf distortion.",
+      "treatments": "Fungicide applications, sulfur treatments, and removal of infected plant parts.",
+      "preventions": "Maintain proper spacing for airflow and apply preventive fungicide sprays during susceptible periods."
+    },
+    {
+      "plant_scientific_name": "Cherry (including sour)",
+      "disease_prevention_advice": "Ensure proper nutrition, adequate spacing, and avoid overcrowding to reduce stress.",
+      "sanitation_measures": "Regularly remove fallen or infected leaves and fruit.",
+      "crop_rotation_and_diversity": "Incorporate different cherry cultivars to lower disease risk.",
+      "water_management_tips": "Water at the base of the plant to avoid wetting foliage and reduce pathogen development."
+    },
+    {
+      "plant": "Corn (maize)",
+      "disease": "Cercospora leaf spot Gray leaf spot",
+      "scientific_name": "Bipolaris zeicola / Cercospora zeae-maydis",
+      "disease_information": "A fungal disease causing lesions on leaves that reduce the photosynthetic area, potentially lowering yield.",
+      "disease_prevalence": "Common in humid, warm climates with extended periods of leaf wetness.",
+      "symptoms": "Small, dark leaf spots that may enlarge and coalesce, causing yellowing and browning of leaves.",
+      "treatments": "Fungicide applications, removal of infected debris, and use of resistant hybrids.",
+      "preventions": "Employ crop rotation, balanced fertilization, and proper field sanitation to lower incidence."
+    },
+    {
+      "plant": "Corn (maize)",
+      "disease": "Common rust",
+      "scientific_name": "Puccinia sorghi",
+      "disease_information": "A fungal disease that appears as reddish-brown pustules on corn leaves, affecting photosynthesis and yield.",
+      "disease_prevalence": "Occurs widely during warm, humid conditions.",
+      "symptoms": "Rust-colored pustules on leaf surfaces; possible defoliation in severe cases.",
+      "treatments": "Application of fungicides and use of resistant corn hybrids.",
+      "preventions": "Use certified seed, maintain field hygiene, and monitor weather conditions closely."
+    },
+    {
+      "plant": "Corn (maize)",
+      "disease": "Northern Leaf Blight",
+      "scientific_name": "Setosphaeria turcica",
+      "disease_information": "A fungal disease that causes long, grayish lesions on corn leaves, potentially leading to yield loss.",
+      "disease_prevalence": "Common in regions with moderate to high humidity.",
+      "symptoms": "Elongated, tan to gray lesions with defined borders on leaves.",
+      "treatments": "Fungicide applications and removal of crop residues to reduce inoculum.",
+      "preventions": "Practice crop rotation and use resistant hybrids to mitigate disease spread."
+    },
+    {
+      "plant_scientific_name": "Corn (maize)",
+      "disease_prevention_advice": "Implement integrated pest and disease management strategies.",
+      "sanitation_measures": "Remove and properly dispose of plant debris after harvest.",
+      "crop_rotation_and_diversity": "Rotate with non-host crops to break the disease cycle.",
+      "water_management_tips": "Optimize irrigation to avoid excess moisture that favors fungal growth."
+    },
+    {
+      "plant": "Grape",
+      "disease": "Black rot",
+      "scientific_name": "Guignardia bidwellii",
+      "disease_information": "A fungal disease that causes circular, dark lesions on leaves and fruit, leading to significant crop loss if untreated.",
+      "disease_prevalence": "Frequent in humid regions and during wet growing seasons.",
+      "symptoms": "Dark, circular spots on leaves and fruits; eventual rot of the affected parts.",
+      "treatments": "Fungicide sprays and removal of infected tissue are commonly recommended.",
+      "preventions": "Ensure proper canopy management and implement strict sanitation practices."
+    },
+    {
+      "plant": "Grape",
+      "disease": "Esca (Black Measles)",
+      "scientific_name": "Phaeomoniella chlamydospora / Phaeoacremonium spp.",
+      "disease_information": "A complex trunk disease causing wood decay and foliar symptoms like interveinal chlorosis and necrosis.",
+      "disease_prevalence": "Common in older vineyards and under stress conditions.",
+      "symptoms": "Discoloration, dieback, and interveinal chlorosis in leaves; woody decay.",
+      "treatments": "Limited control options; focus on pruning, sanitation, and use of disease-free planting material.",
+      "preventions": "Regular monitoring, prompt removal of infected material, and careful vineyard management."
+    },
+    {
+      "plant": "Grape",
+      "disease": "Leaf blight (Isariopsis Leaf Spot)",
+      "scientific_name": "Isariopsis griseola",
+      "disease_information": "A fungal infection that causes small, dark, circular spots on the leaves, reducing photosynthetic capacity.",
+      "disease_prevalence": "More common in warm, humid climates.",
+      "symptoms": "Small, dark spots on leaves often surrounded by a yellow halo.",
+      "treatments": "Fungicide applications combined with improved air circulation in the canopy.",
+      "preventions": "Maintain proper spacing and ensure effective pruning to reduce humidity within the canopy."
+    },
+    {
+      "plant_scientific_name": "Grape",
+      "disease_prevention_advice": "Ensure balanced fertilization and proper training of vines.",
+      "sanitation_measures": "Regularly remove fallen leaves and pruning debris.",
+      "crop_rotation_and_diversity": "Not typically applicable; focus on selecting resistant clones.",
+      "water_management_tips": "Adopt controlled irrigation to prevent excessive moisture."
+    },
+    {
+      "plant": "Orange",
+      "disease": "Haunglongbing (Citrus greening)",
+      "scientific_name": "Candidatus Liberibacter spp.",
+      "disease_information": "A bacterial disease transmitted by psyllids that causes yellowing of leaves, misshapen and bitter fruits, and eventual tree decline.",
+      "disease_prevalence": "Widely distributed in affected citrus regions; poses severe economic impact.",
+      "symptoms": "Yellow shoots, blotchy leaves, and lopsided fruits.",
+      "treatments": "Vector control, removal of infected trees, and supportive cultural practices.",
+      "preventions": "Plant certified disease-free stock, manage insect vectors, and regularly monitor groves."
+    },
+    {
+      "plant": "Peach",
+      "disease": "Bacterial spot",
+      "scientific_name": "Xanthomonas arboricola pv. pruni",
+      "disease_information": "A bacterial disease that produces dark, water-soaked lesions on leaves, fruit, and twigs.",
+      "disease_prevalence": "Common in warm, humid environments where bacterial growth is favored.",
+      "symptoms": "Water-soaked spots that become necrotic; lesions on leaves and fruits.",
+      "treatments": "Copper-based bactericides and the use of resistant cultivars.",
+      "preventions": "Regular monitoring, proper spacing, and good sanitation practices."
+    },
+    {
+      "plant_scientific_name": "Peach",
+      "disease_prevention_advice": "Adopt proper nutritional and pruning practices to maintain tree vigor.",
+      "sanitation_measures": "Remove infected material and fallen debris promptly.",
+      "crop_rotation_and_diversity": "Focus on cultivar selection rather than rotation for perennial crops.",
+      "water_management_tips": "Ensure adequate drainage and avoid over-irrigation."
+    },
+    {
+      "plant": "Pepper, bell",
+      "disease": "Bacterial spot",
+      "scientific_name": "Xanthomonas campestris pv. vesicatoria",
+      "disease_information": "A bacterial disease that produces dark, water-soaked spots on leaves and fruit, reducing plant vigor.",
+      "disease_prevalence": "Common in warm, humid conditions and in high-density plantings.",
+      "symptoms": "Dark spots on foliage and fruit with a water-soaked appearance.",
+      "treatments": "Copper-based sprays and the use of disease-resistant varieties.",
+      "preventions": "Adopt strict sanitation practices and maintain proper plant spacing."
+    },
+    {
+      "plant_scientific_name": "Pepper, bell",
+      "disease_prevention_advice": "Maintain overall plant health with balanced fertilization and proper care.",
+      "sanitation_measures": "Regularly remove diseased foliage and sanitize tools.",
+      "crop_rotation_and_diversity": "Rotate with non-solanaceous crops to reduce pathogen buildup.",
+      "water_management_tips": "Water at the base of the plant to minimize leaf wetness."
+    },
+    {
+      "plant": "Potato",
+      "disease": "Early blight",
+      "scientific_name": "Alternaria solani",
+      "disease_information": "A fungal disease that causes concentric ring lesions on potato leaves, leading to defoliation and reduced yield.",
+      "disease_prevalence": "Common in moderate climates with high humidity and temperature fluctuations.",
+      "symptoms": "Concentric, target-like lesions on leaves; premature defoliation.",
+      "treatments": "Timely fungicide applications and removal of infected leaves.",
+      "preventions": "Crop rotation, proper spacing, and the use of resistant varieties."
+    },
+    {
+      "plant": "Potato",
+      "disease": "Late blight",
+      "scientific_name": "Phytophthora infestans",
+      "disease_information": "A devastating disease causing rapid decay of foliage and tubers, historically linked to significant crop losses.",
+      "disease_prevalence": "Highly prevalent in cool, moist conditions; responsible for major outbreaks.",
+      "symptoms": "Dark lesions on leaves and tubers, with rapid disease progression.",
+      "treatments": "Application of fungicides and removal of infected plants immediately.",
+      "preventions": "Adopt strict field sanitation, timely fungicide sprays, and crop rotation."
+    },
+    {
+      "plant_scientific_name": "Potato",
+      "disease_prevention_advice": "Use disease-free seed potatoes and maintain balanced soil fertility.",
+      "sanitation_measures": "Remove and destroy all infected plant debris after harvest.",
+      "crop_rotation_and_diversity": "Rotate with non-solanaceous crops to minimize pathogen buildup.",
+      "water_management_tips": "Avoid over-irrigation and ensure proper soil drainage."
+    },
+    {
+      "plant_scientific_name": "Raspberry",
+      "disease_prevention_advice": "Provide adequate fertilization and proper plant spacing to maintain vigor.",
+      "sanitation_measures": "Regularly remove dead canes and prune to improve airflow.",
+      "crop_rotation_and_diversity": "Integrate with other berry crops to diversify risk.",
+      "water_management_tips": "Utilize drip irrigation to maintain consistent moisture without excess."
+    },
+    {
+      "plant_scientific_name": "Soybean",
+      "disease_prevention_advice": "Choose resistant varieties and manage soil fertility effectively.",
+      "sanitation_measures": "Eliminate plant debris and volunteer plants that may harbor pathogens.",
+      "crop_rotation_and_diversity": "Rotate with non-leguminous crops to disrupt disease cycles.",
+      "water_management_tips": "Ensure proper drainage and avoid excessive soil moisture."
+    },
+    {
+      "plant": "Squash",
+      "disease": "Powdery mildew",
+      "scientific_name": "Podosphaera xanthii",
+      "disease_information": "A fungal disease presenting as a white powdery coating on leaves, leading to reduced photosynthesis and vigor.",
+      "disease_prevalence": "Common in warm, dry climates with sporadic humidity spikes.",
+      "symptoms": "White powdery spots on leaves that may lead to early leaf drop.",
+      "treatments": "Fungicide applications and proper plant spacing to improve air flow.",
+      "preventions": "Use resistant varieties, monitor humidity, and maintain field sanitation."
+    },
+    {
+      "plant": "Strawberry",
+      "disease": "Leaf scorch",
+      "scientific_name": "Uncertain – likely linked to abiotic stress factors",
+      "disease_information": "A condition where leaves develop brown, scorched edges, often influenced by environmental stress.",
+      "disease_prevalence": "Varies regionally, often linked to water or nutrient stress.",
+      "symptoms": "Browning or scorching along leaf margins.",
+      "treatments": "Adjust irrigation practices and consider protective sprays if secondary infections occur.",
+      "preventions": "Maintain optimal watering and apply mulches to moderate soil moisture."
+    },
+    {
+      "plant_scientific_name": "Strawberry",
+      "disease_prevention_advice": "Ensure balanced fertilization and proper spacing to reduce stress.",
+      "sanitation_measures": "Remove plant debris and sanitize tools regularly.",
+      "crop_rotation_and_diversity": "Rotate with non-host crops to minimize disease pressure.",
+      "water_management_tips": "Use drip irrigation to maintain consistent moisture without wetting foliage."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Bacterial spot",
+      "scientific_name": "Xanthomonas spp.",
+      "disease_information": "A bacterial disease that produces small, dark lesions on leaves and fruits, potentially leading to reduced plant vigor.",
+      "disease_prevalence": "Common in warm, humid environments and in high-density plantings.",
+      "symptoms": "Dark, water-soaked spots on leaves and fruits.",
+      "treatments": "Copper-based bactericides and removal of infected tissue.",
+      "preventions": "Maintain strict sanitation, use resistant varieties, and provide proper spacing."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Early blight",
+      "scientific_name": "Alternaria solani",
+      "disease_information": "A fungal disease that causes concentric, target-like lesions on tomato leaves leading to defoliation.",
+      "disease_prevalence": "Common in warm, humid conditions.",
+      "symptoms": "Concentric lesions on leaves and premature leaf drop.",
+      "treatments": "Fungicide sprays and removal of infected foliage.",
+      "preventions": "Implement crop rotation, use resistant varieties, and manage irrigation carefully."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Late blight",
+      "scientific_name": "Phytophthora infestans",
+      "disease_information": "A highly destructive disease causing rapid decay of foliage and fruit, historically notorious for devastating crops.",
+      "disease_prevalence": "Thrives in cool, moist conditions and is a major concern in susceptible regions.",
+      "symptoms": "Dark lesions on leaves and fruits with rapid disease progression.",
+      "treatments": "Fungicide applications, rapid removal of infected plants, and use of resistant varieties.",
+      "preventions": "Enforce strict sanitation, timely fungicide applications, and effective crop rotation."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Leaf Mold",
+      "scientific_name": "Passalora fulva",
+      "disease_information": "A fungal disease that produces a moldy appearance on the underside of tomato leaves, affecting photosynthesis.",
+      "disease_prevalence": "Common in greenhouse and high humidity field conditions.",
+      "symptoms": "Grayish mold on the underside of leaves; yellowing foliage.",
+      "treatments": "Fungicide treatments and improving air circulation.",
+      "preventions": "Reduce humidity, ensure proper ventilation, and monitor regularly."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Septoria leaf spot",
+      "scientific_name": "Septoria lycopersici",
+      "disease_information": "A fungal disease characterized by numerous small, dark spots on tomato leaves, reducing photosynthetic capacity.",
+      "disease_prevalence": "Widespread in regions with extended periods of leaf wetness.",
+      "symptoms": "Small, circular dark spots on leaves with yellow halos.",
+      "treatments": "Fungicide applications and removal of infected foliage.",
+      "preventions": "Practice crop rotation and adjust irrigation to minimize leaf wetness."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Spider mites Two-spotted spider mite",
+      "scientific_name": "Tetranychus urticae",
+      "disease_information": "A pest infestation that causes stippling, bronzing, and in severe cases, leaf drop due to mite feeding.",
+      "disease_prevalence": "Common in hot, dry conditions.",
+      "symptoms": "Fine webbing, tiny stippling spots on leaves, and discoloration.",
+      "treatments": "Miticides and regular monitoring with water sprays to dislodge mites.",
+      "preventions": "Maintain plant vigor, control dust and heat, and use reflective mulches if necessary."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Target Spot",
+      "scientific_name": "Corynespora cassiicola",
+      "disease_information": "A fungal disease that forms circular lesions with distinct borders on tomato leaves.",
+      "disease_prevalence": "Favored by warm and humid conditions.",
+      "symptoms": "Circular, brown spots on leaves that may enlarge over time.",
+      "treatments": "Fungicide sprays and removal of severely affected foliage.",
+      "preventions": "Maintain field sanitation and use resistant varieties where available."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Tomato Yellow Leaf Curl Virus",
+      "scientific_name": "Tomato yellow leaf curl virus",
+      "disease_information": "A viral disease transmitted by whiteflies, leading to yellowing, upward curling of leaves, and stunted growth.",
+      "disease_prevalence": "Widespread in tropical and subtropical regions.",
+      "symptoms": "Yellowed, curled leaves and reduced plant vigor.",
+      "treatments": "Control whitefly populations and remove severely affected plants.",
+      "preventions": "Utilize resistant varieties, enforce vector control measures, and maintain field hygiene."
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Tomato mosaic virus",
+      "scientific_name": "Tomato mosaic virus",
+      "disease_information": "A viral disease that causes mottled leaves and distortion of fruits, impacting overall plant productivity.",
+      "disease_prevalence": "Common in diverse climates; spread primarily through mechanical means.",
+      "symptoms": "Mottled, discolored leaves and malformed fruits.",
+      "treatments": "Remove infected plants and sanitize tools to prevent spread.",
+      "preventions": "Use virus-free seeds, practice strict sanitation, and avoid mechanical injury."
+    },
+    {
+      "plant_scientific_name": "Tomato",
+      "disease_prevention_advice": "Maintain proper nutrition, avoid overcrowding, and monitor plants regularly for early signs of stress.",
+      "sanitation_measures": "Remove fallen leaves and sanitize tools between uses.",
+      "crop_rotation_and_diversity": "Rotate with non-solanaceous crops to reduce soil-borne pathogens.",
+      "water_management_tips": "Water at the base of the plant and avoid overhead irrigation to reduce leaf wetness."
+    }
+  ]
+}
